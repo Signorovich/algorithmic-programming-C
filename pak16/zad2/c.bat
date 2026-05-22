@@ -1,0 +1,1 @@
+gcc -std=c99 test.c zlib/adler32.c zlib/compress.c zlib/crc32.c zlib/deflate.c zlib/infback.c zlib/inffast.c zlib/inflate.c zlib/inftrees.c zlib/trees.c zlib/uncompr.c zlib/zutil.c zlib/minizip/unzip.c zlib/minizip/ioapi.c -Izlib -Izlib/minizip -DUSE_CRYPT -o checked_solution 
